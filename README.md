@@ -1,7 +1,9 @@
 # dorelli
 
-Put your static website online on [Dorelli Cloud](https://dorelli.cloud),
-from your terminal or straight from an AI tool.
+Put your static website online with [DIR Hosting](https://dirhosting.nl),
+from your terminal or straight from an AI tool. DIR Hosting runs on
+[Dorelli Cloud](https://dorelli.cloud); that is why you log in at dorelli.cloud
+and why the command, the package and the addresses keep that name.
 
 Built with Lovable, v0, Claude or Cursor? One command and your site is live
 on `your-name.dorelli.cloud`. No account needed.
@@ -48,8 +50,10 @@ npx github:dorelli-cloud/cli mcp               # run as an MCP server
 Options for `deploy`: `--email`, `--slug`, `--yes` (never ask anything, for
 scripts and AI tools), and `--location <code>`: where the site runs, a code
 from https://dorelli.cloud/api/locations such as `azure:westeurope`. Without
-it Dorelli chooses, in the EU. The location counts for the first publication;
-a site moves later under Location in the portal. Since version 0.5.0.
+it Dorelli chooses, in the EU. The location counts for the first publication.
+An app runs on the standard place until its first payment; then you choose its
+place once under Location in the portal, and after that it moves only through a
+support ticket. Since version 0.5.0.
 
 `put` and `rm` change a few files without the rest of the site on your
 computer, for example a new photo: `put photo.jpg --dir images`. Each command
@@ -68,7 +72,9 @@ dorelli deploy
 
 Those tools have a terminal, so this works without installing anything:
 
-> "Deploy this folder to Dorelli with npx github:dorelli-cloud/cli deploy"
+> "Deploy this folder to DIR Hosting with npx github:dorelli-cloud/cli deploy"
+
+"Deploy this to Dorelli" works just as well.
 
 Prefer an MCP tool, so the model can call it itself:
 
@@ -85,7 +91,7 @@ your project needs a server, a database or a build step, build it first
 (`npm run build`) and publish the output folder.
 
 A trial site stays up for 14 days and is not indexed by Google. Want to keep
-it, with your own domain name and email? Dorelli does that for € 10 a month;
+it, with your own domain name and email? DIR Hosting does that for € 10 a month;
 after publishing you get an email with the management link.
 
 ## Using another server

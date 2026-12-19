@@ -1,20 +1,38 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cloud.dorelli/dorelli",
-  "description": "Deploy a static site or a Node app to Dorelli Cloud (dorelli.cloud): live on <name>.dorelli.cloud within a minute, hosted in the Netherlands. No PHP, no Python. EUR 10 per month for a website, EUR 15 for an app.",
+  "title": "DIR Hosting",
+  "description": "Publish a static website on DIR Hosting, which runs on Dorelli Cloud, hosted in the Netherlands.",
+  "websiteUrl": "https://dirhosting.nl",
   "repository": {
     "url": "https://github.com/dorelli-cloud/cli",
     "source": "github"
   },
-  "version": "0.5.0",
+  "version": "0.5.1",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "dorelli",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "transport": { "type": "stdio" },
       "packageArguments": [{ "type": "positional", "value": "mcp" }]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.dirhosting.nl/{slug}",
+      "variables": {
+        "slug": { "description": "The name of your site, as in <name>.dorelli.cloud.", "isRequired": true }
+      }
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.dorelli.cloud/{slug}",
+      "variables": {
+        "slug": { "description": "The name of your site, as in <name>.dorelli.cloud.", "isRequired": true }
+      }
     }
   ]
 }

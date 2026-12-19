@@ -37,7 +37,7 @@ const TOOLS = [
   {
     name: "deploy_site",
     description:
-      "Publish a folder with a static website on Dorelli Cloud. The site is online at <name>.dorelli.cloud within a minute. The first publication needs an email address; after that .dorelli.json remembers the site and this publishes the same site again.",
+      "Publish a folder with a static website on DIR Hosting, which runs on Dorelli Cloud. The site is online at <name>.dorelli.cloud within a minute. The first publication needs an email address; after that .dorelli.json remembers the site and this publishes the same site again.",
     inputSchema: {
       type: "object",
       properties: {

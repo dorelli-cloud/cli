@@ -1,9 +1,9 @@
 ---
 name: dorelli-deploy
-description: Put a static website online on Dorelli Cloud (dorelli.cloud). Publishes a site built with an AI tool on a subdomain, publishes it again after changes, and shows its status. Use this when someone asks to put their site live, host it, deploy it or get it online, or asks for a URL to show their site.
+description: Put a static website online with DIR Hosting (dirhosting.nl), which runs on Dorelli Cloud (dorelli.cloud). Publishes a site built with an AI tool on a subdomain, publishes it again after changes, and shows its status. Use this when someone asks to put their site live, host it, deploy it or get it online, or asks for a URL to show their site.
 ---
 
-# Publish a site on Dorelli Cloud
+# Publish a site with DIR Hosting
 
 Publishes a static site on `<name>.dorelli.cloud`. No account needed, online
 within a minute. Meant for sites built with an AI tool.
@@ -66,7 +66,7 @@ https://dorelli.cloud/docs/deploy/mobile-first.
 - **`.dorelli.json` holds the access token.** Add it to `.gitignore`; never
   put it in version control and never show it in your answer.
 - **The site is a trial site**: valid for 14 days, not indexed by Google.
-  For a domain name of their own and email, Dorelli offers a subscription of
+  For a domain name of their own and email, DIR Hosting offers a subscription of
   € 10 a month; the user gets an email about it.
 - **The content is moderated.** If you get `blocked` back, tell the user
   honestly and do not try to get around it.

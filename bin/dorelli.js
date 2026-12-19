@@ -44,6 +44,8 @@ Options for deploy:
   --slug <name>      the subdomain you want (otherwise we pick one)
   --location <code>  where it runs, a code from https://dorelli.cloud/api/locations
                      such as azure:westeurope (otherwise Dorelli chooses, in the EU)
+  --api <url>        the server to publish to (default: https://dorelli.cloud, or DORELLI_API);
+                     https://dirhosting.nl publishes to DIR Hosting, on Azure in the EU, without --location
   --yes              never ask anything (for scripts and AI tools)
 
 The first publication writes ${CONFIG_BESTAND} with your site id and token.

@@ -48,9 +48,11 @@ npx github:dorelli-cloud/cli mcp               # run as an MCP server
 ```
 
 Options for `deploy`: `--email`, `--slug`, `--yes` (never ask anything, for
-scripts and AI tools), and `--location <code>`: where the site runs, a code
-from https://dorelli.cloud/api/locations such as `azure:westeurope`. Without
-it Dorelli chooses, in the EU. The location counts for the first publication.
+scripts and AI tools), `--api https://dirhosting.nl` to publish to DIR Hosting,
+where every site runs in the EU and you choose no place, and, on Dorelli Cloud
+only, `--location <code>`: where the site runs, a code from
+https://dorelli.cloud/api/locations. Without it Dorelli chooses, in the EU. The
+location counts for the first publication.
 An app runs on the standard place until its first payment; then you choose its
 place once under Location in the portal, and after that it moves only through a
 support ticket. Since version 0.5.0.

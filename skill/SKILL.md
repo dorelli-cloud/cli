@@ -13,10 +13,14 @@ within a minute. Meant for sites built with an AI tool.
 Run in the project folder:
 
 ```bash
-npx github:dorelli-cloud/cli deploy --email <the user's address> --yes
+npx github:dorelli-cloud/cli deploy --email <the user's address> --api https://dirhosting.nl --yes
 ```
 
 **The last line of the output is the URL.** Give it to the user.
+
+`--api https://dirhosting.nl` publishes to DIR Hosting, where every site runs in
+the EU and nobody chooses a place. Does the user ask for Dorelli Cloud itself,
+or for a place of their own choice? Then leave `--api` out of every command.
 
 Ask the user for the email address if you do not have it; the management link
 goes there. Never use a made-up address.
@@ -26,7 +30,7 @@ goes there. Never use a made-up address.
 After the first time there is a `.dorelli.json` in the folder. Then just run:
 
 ```bash
-npx github:dorelli-cloud/cli deploy --yes
+npx github:dorelli-cloud/cli deploy --api https://dirhosting.nl --yes
 ```
 
 That updates the **same** site, on the same address. No email address needed.
@@ -35,7 +39,7 @@ This is the normal loop while building: change, publish, look.
 ## Status
 
 ```bash
-npx github:dorelli-cloud/cli status
+npx github:dorelli-cloud/cli status --api https://dirhosting.nl
 ```
 
 ## Build for a phone and for Google
@@ -66,8 +70,9 @@ https://dorelli.cloud/docs/deploy/mobile-first.
 - **`.dorelli.json` holds the access token.** Add it to `.gitignore`; never
   put it in version control and never show it in your answer.
 - **The site is a trial site**: valid for 14 days, not indexed by Google.
-  For a domain name of their own and email, DIR Hosting offers a subscription of
-  € 10 a month; the user gets an email about it.
+  To keep it, on a domain name of their own and with its mail forwarded, the
+  user takes a plan of DIR Hosting; the prices are on
+  https://dirhosting.nl/en/pricing. The user gets an email about it.
 - **The content is moderated.** If you get `blocked` back, tell the user
   honestly and do not try to get around it.
 

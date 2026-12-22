@@ -2,9 +2,9 @@
 // CLI for Dorelli Cloud.
 //
 // Meant to be run by an AI tool as well: Claude Code, Codex and Cursor all
-// have a shell and follow "run npx dorelli deploy" without the user having to
-// configure anything. That is why the output is short and unambiguous, and the
-// result is always on the last line.
+// have a shell and follow "run npx github:dorelli-cloud/cli deploy" without the
+// user having to configure anything. That is why the output is short and
+// unambiguous, and the result is always on the last line.
 //
 // All output is English, like llms.txt: an agent or a developer outside the
 // Netherlands can read what went wrong.
@@ -27,12 +27,12 @@ import {
 const HELP = `
 dorelli: put your static website online
 
-  npx dorelli deploy [folder]   publish (or publish again)
-  npx dorelli status [folder]   show status and expiry date
-  npx dorelli files             list the files on your site
-  npx dorelli put <file...>     add or replace files on your site, in one publication
-  npx dorelli rm <path...>      remove files from your site, in one publication
-  npx dorelli mcp               run as an MCP server (for Claude Code and similar)
+  npx github:dorelli-cloud/cli deploy [folder]   publish (or publish again)
+  npx github:dorelli-cloud/cli status [folder]   show status and expiry date
+  npx github:dorelli-cloud/cli files             list the files on your site
+  npx github:dorelli-cloud/cli put <file...>     add or replace files on your site, in one publication
+  npx github:dorelli-cloud/cli rm <path...>      remove files from your site, in one publication
+  npx github:dorelli-cloud/cli mcp               run as an MCP server (for Claude Code and similar)
 
 Options for put:
   --dir <folder>     the folder on your site, for example images (default: the top)

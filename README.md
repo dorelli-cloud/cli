@@ -9,10 +9,14 @@ Built with Lovable, v0, Claude or Cursor? One command and your site is live
 on `your-name.dorelli.cloud`. No account needed.
 
 ```bash
-npx github:dorelli-cloud/cli deploy --email you@example.com
+npx github:dorelli-cloud/cli deploy --email you@example.com --api https://dirhosting.nl
 ```
 
 The last line of the output is your URL. Done.
+
+`--api https://dirhosting.nl` publishes to DIR Hosting: your site runs in the EU
+and there is no place to choose. Leave it out and the command publishes to
+Dorelli Cloud itself.
 
 > The package runs straight from GitHub; you only need Node 18+ and git.
 > Once it is on npm the command gets shorter (`npx dorelli`).
@@ -67,21 +71,21 @@ Typing it often? Install it once, and after that it is just `dorelli`:
 
 ```bash
 npm install -g github:dorelli-cloud/cli
-dorelli deploy
+dorelli deploy --api https://dirhosting.nl
 ```
 
 ## From Claude Code, Codex or Cursor
 
 Those tools have a terminal, so this works without installing anything:
 
-> "Deploy this folder to DIR Hosting with npx github:dorelli-cloud/cli deploy"
+> "Deploy this folder to DIR Hosting with npx github:dorelli-cloud/cli deploy --api https://dirhosting.nl"
 
 "Deploy this to Dorelli" works just as well.
 
 Prefer an MCP tool, so the model can call it itself:
 
 ```bash
-claude mcp add dorelli -- npx -y github:dorelli-cloud/cli mcp
+claude mcp add dorelli -e DORELLI_API=https://dirhosting.nl -- npx -y github:dorelli-cloud/cli mcp
 ```
 
 After that `deploy_site` and `site_status` are available.
@@ -93,8 +97,10 @@ your project needs a server, a database or a build step, build it first
 (`npm run build`) and publish the output folder.
 
 A trial site stays up for 14 days and is not indexed by Google. Want to keep
-it, with your own domain name and email? DIR Hosting does that for € 10 a month;
-after publishing you get an email with the management link.
+it, on your own domain name and with mail to that domain forwarded to your
+inbox? DIR Hosting does that for a fixed price a month, see
+[the prices](https://dirhosting.nl/en/pricing). After publishing you get an
+email with the management link.
 
 ## Using another server
 

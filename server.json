@@ -2,19 +2,19 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cloud.dorelli/dorelli",
   "title": "DIR Hosting",
-  "description": "Publish a static website on DIR Hosting, which runs on Dorelli Cloud, hosted in the Netherlands.",
+  "description": "Publish a static website on DIR Hosting, which runs on Dorelli Cloud, hosted in the EU.",
   "websiteUrl": "https://dirhosting.nl",
   "repository": {
     "url": "https://github.com/dorelli-cloud/cli",
     "source": "github"
   },
-  "version": "0.5.1",
+  "version": "0.5.2",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "dorelli",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "transport": { "type": "stdio" },
       "packageArguments": [{ "type": "positional", "value": "mcp" }]
     }

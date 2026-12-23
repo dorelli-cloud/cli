@@ -1,6 +1,6 @@
 {
   "name": "dorelli",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Put your static website online on Dorelli Cloud, from your terminal or from an AI tool such as Claude Code, Codex or Cursor.",
   "keywords": [
     "hosting",
@@ -36,7 +36,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "fflate": "^0.8.2"
+    "fflate": "0.8.3"
   },
   "mcpName": "cloud.dorelli/dorelli"
 }

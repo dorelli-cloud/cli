@@ -13,8 +13,10 @@ within a minute. Meant for sites built with an AI tool.
 Run in the project folder:
 
 ```bash
-npx github:dorelli-cloud/cli deploy --email <the user's address> --api https://dirhosting.nl --yes
+npx -y https://codeload.github.com/dorelli-cloud/cli/tar.gz/13dab3e675f73e7c39d9b095d3ff3442714ef429 deploy --email <the user's address> --api https://dirhosting.nl --yes
 ```
+
+The long code is one exact version of the CLI. Copy the command as it is.
 
 **The last line of the output is the URL.** Give it to the user.
 
@@ -30,7 +32,7 @@ goes there. Never use a made-up address.
 After the first time there is a `.dorelli.json` in the folder. Then just run:
 
 ```bash
-npx github:dorelli-cloud/cli deploy --api https://dirhosting.nl --yes
+npx -y https://codeload.github.com/dorelli-cloud/cli/tar.gz/13dab3e675f73e7c39d9b095d3ff3442714ef429 deploy --api https://dirhosting.nl --yes
 ```
 
 That updates the **same** site, on the same address. No email address needed.
@@ -39,7 +41,7 @@ This is the normal loop while building: change, publish, look.
 ## Status
 
 ```bash
-npx github:dorelli-cloud/cli status --api https://dirhosting.nl
+npx -y https://codeload.github.com/dorelli-cloud/cli/tar.gz/13dab3e675f73e7c39d9b095d3ff3442714ef429 status --api https://dirhosting.nl
 ```
 
 ## Build for a phone and for Google

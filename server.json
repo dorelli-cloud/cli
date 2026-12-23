@@ -8,13 +8,13 @@
     "url": "https://github.com/dorelli-cloud/cli",
     "source": "github"
   },
-  "version": "0.5.2",
+  "version": "0.5.3",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "dorelli",
-      "version": "0.5.2",
+      "version": "0.5.3",
       "transport": { "type": "stdio" },
       "packageArguments": [{ "type": "positional", "value": "mcp" }]
     }
